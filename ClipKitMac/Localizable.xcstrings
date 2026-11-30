@@ -1,6 +1,9 @@
 {
   "sourceLanguage" : "zh-Hans",
   "strings" : {
+    "" : {
+
+    },
     "about.github" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1194,8 +1197,170 @@
         }
       }
     },
-    "MIT License" : {
-
+    "history.day" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "天"
+          }
+        }
+      }
+    },
+    "history.forever" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "永久"
+          }
+        }
+      }
+    },
+    "history.month" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "个月"
+          }
+        }
+      }
+    },
+    "history.week" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "周"
+          }
+        }
+      }
+    },
+    "history.year" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "年"
+          }
+        }
+      }
+    },
+    "menu.about" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "关于 ClipKit"
+          }
+        }
+      }
+    },
+    "menu.open" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "打开 ClipKit"
+          }
+        }
+      }
+    },
+    "menu.position" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "停留位置"
+          }
+        }
+      }
+    },
+    "menu.quit" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "退出 ClipKit"
+          }
+        }
+      }
+    },
+    "menu.settings" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "设置…"
+          }
+        }
+      }
+    },
+    "menu.settings.help" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "设置"
+          }
+        }
+      }
+    },
+    "paste.activeApp" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "到当前活动应用"
+          }
+        }
+      }
+    },
+    "paste.activeApp.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "将选定的项目直接粘贴到您当前正在使用的应用程序中。"
+          }
+        }
+      }
+    },
+    "paste.clipboard" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "到剪贴板"
+          }
+        }
+      }
+    },
+    "paste.clipboard.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "将选定的项目复制到系统剪贴板，以便稍后手动粘贴。"
+          }
+        }
+      }
     },
     "position.bottom" : {
       "extractionState" : "manual",
@@ -1442,6 +1607,149 @@
         }
       }
     },
+    "settings.about.help" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "帮助中心"
+          }
+        }
+      }
+    },
+    "settings.about.license" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "许可证"
+          }
+        }
+      }
+    },
+    "settings.about.storage" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "数据存储"
+          }
+        }
+      }
+    },
+    "settings.about.storage.local" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "仅保存在本机"
+          }
+        }
+      }
+    },
+    "settings.about.version" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "版本"
+          }
+        }
+      }
+    },
+    "settings.ai.available" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "可用"
+          }
+        }
+      }
+    },
+    "settings.ai.features" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "自动处理"
+          }
+        }
+      }
+    },
+    "settings.ai.format.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "识别 JSON 并生成两空格缩进的易读版本。"
+          }
+        }
+      }
+    },
+    "settings.ai.model" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Apple 智能"
+          }
+        }
+      }
+    },
+    "settings.ai.privacyNote" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "ClipKit 不会把剪贴板内容发送到网络；不支持 Apple 智能的设备只会执行本地 JSON 美化。"
+          }
+        }
+      }
+    },
+    "settings.ai.summary.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "长文本自动提取两到三句核心要点。"
+          }
+        }
+      }
+    },
+    "settings.ai.translate.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "文本语言与系统语言不一致时自动翻译。"
+          }
+        }
+      }
+    },
+    "settings.ai.unavailable" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "当前系统不可用，使用本地降级处理"
+          }
+        }
+      }
+    },
     "settings.aiEnabled" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1477,6 +1785,17 @@
         }
       }
     },
+    "settings.aiEnabled.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "自动翻译、格式化 JSON 和总结长文本。所有处理均在本机完成。"
+          }
+        }
+      }
+    },
     "settings.aiUnavailable" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1508,6 +1827,39 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "当前系统不支持 Apple 智能，AI 功能将自动降级为仅 JSON 美化。"
+          }
+        }
+      }
+    },
+    "settings.backgroundRunning" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "后台运行"
+          }
+        }
+      }
+    },
+    "settings.backgroundRunning.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "关闭面板后仍驻留在菜单栏，随时响应快捷键。"
+          }
+        }
+      }
+    },
+    "settings.cancel" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "取消"
           }
         }
       }
@@ -1582,6 +1934,50 @@
         }
       }
     },
+    "settings.delete" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "删除"
+          }
+        }
+      }
+    },
+    "settings.deleteHistory" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "删除历史…"
+          }
+        }
+      }
+    },
+    "settings.deleteHistory.message" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "固定的项目也会被删除，此操作无法撤销。"
+          }
+        }
+      }
+    },
+    "settings.deleteHistory.title" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "删除所有历史记录？"
+          }
+        }
+      }
+    },
     "settings.general" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1613,6 +2009,39 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通用"
+          }
+        }
+      }
+    },
+    "settings.help" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "帮助中心"
+          }
+        }
+      }
+    },
+    "settings.icloud" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "iCloud 同步"
+          }
+        }
+      }
+    },
+    "settings.icloud.unavailable" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "即将推出"
           }
         }
       }
@@ -1687,24 +2116,90 @@
         }
       }
     },
-    "settings.interval.max" : {
+    "settings.intelligence" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "2.0s"
+            "value" : "智能"
           }
         }
       }
     },
-    "settings.interval.min" : {
+    "settings.keyboard" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "0.1s"
+            "value" : "键盘快捷键"
+          }
+        }
+      }
+    },
+    "settings.keyboard.hint" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "快捷键全局生效。若无法使用，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 ClipKit。"
+          }
+        }
+      }
+    },
+    "settings.keyboard.open" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "启动 ClipKit"
+          }
+        }
+      }
+    },
+    "settings.keyboard.plainText" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "纯文本模式"
+          }
+        }
+      }
+    },
+    "settings.keyboard.quickPaste" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "快速粘贴"
+          }
+        }
+      }
+    },
+    "settings.keyboard.recording" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "按下快捷键…"
+          }
+        }
+      }
+    },
+    "settings.keyboard.reset" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "将快捷键重置为默认…"
           }
         }
       }
@@ -1744,6 +2239,28 @@
         }
       }
     },
+    "settings.launchAtLogin.error.message" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "请检查系统设置中的登录项权限后重试。"
+          }
+        }
+      }
+    },
+    "settings.launchAtLogin.error.title" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "无法修改登录项"
+          }
+        }
+      }
+    },
     "settings.maxItems" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1779,13 +2296,211 @@
         }
       }
     },
-    "settings.section.data" : {
+    "settings.maxItems.title" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "数据"
+            "value" : "最多保留记录"
+          }
+        }
+      }
+    },
+    "settings.maxItems.value" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%d 条"
+          }
+        }
+      }
+    },
+    "settings.ok" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "好"
+          }
+        }
+      }
+    },
+    "settings.paste.plainText" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "始终以纯文本粘贴"
+          }
+        }
+      }
+    },
+    "settings.privacy" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "隐私"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignoredApps" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "忽略应用程序"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignoredApps.add" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "添加应用程序"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignoredApps.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "不要保存从以下应用程序复制的内容。"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignoredApps.empty" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "尚未忽略任何应用程序"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignoredApps.panelTitle" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "选择要忽略的应用程序"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignoredApps.remove" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "移除应用程序"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignorePasswords" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "忽略机密内容"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignorePasswords.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "检测到密码和敏感数据时不保存。"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignoreTransient" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "忽略瞬时内容"
+          }
+        }
+      }
+    },
+    "settings.privacy.ignoreTransient.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "不要保存其他应用程序生成的临时数据。"
+          }
+        }
+      }
+    },
+    "settings.privacy.linkPreview" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "生成链接预览"
+          }
+        }
+      }
+    },
+    "settings.privacy.linkPreview.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "保存链接时提取域名并生成快速预览。"
+          }
+        }
+      }
+    },
+    "settings.privacy.showDuringSharing" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "在屏幕共享期间显示"
+          }
+        }
+      }
+    },
+    "settings.privacy.showDuringSharing.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "允许在共享屏幕时向其他人显示 ClipKit 面板。"
           }
         }
       }
@@ -1891,6 +2606,39 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "监听"
+          }
+        }
+      }
+    },
+    "settings.section.paste" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "粘贴项目"
+          }
+        }
+      }
+    },
+    "settings.sound" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "音效"
+          }
+        }
+      }
+    },
+    "settings.sound.detail" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "检测到新的剪贴板内容时播放轻提示音。"
           }
         }
       }
@@ -2034,6 +2782,9 @@
           }
         }
       }
+    },
+    "v%@" : {
+
     }
   },
   "version" : "1.0"
