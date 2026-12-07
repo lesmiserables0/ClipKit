@@ -10,9 +10,10 @@ struct SettingsView: View {
     @AppStorage("clipkit.ignorePasswords") private var ignorePasswords = true
     @AppStorage("clipkit.pollInterval") private var pollInterval = 0.3
     @AppStorage("clipkit.aiEnabled") private var aiEnabled = true
+    @AppStorage("clipkit.settingsTab") private var selectedTab = 0
 
     var body: some View {
-        TabView {
+        TabView(selection: $selectedTab) {
             generalTab
                 .tabItem {
                     Label {
@@ -21,6 +22,17 @@ struct SettingsView: View {
                         Image(systemName: "gear")
                     }
                 }
+                .tag(0)
+
+            appearanceTab
+                .tabItem {
+                    Label {
+                        Text(String(localized: "settings.appearance", defaultValue: "外观"))
+                    } icon: {
+                        Image(systemName: "paintbrush")
+                    }
+                }
+                .tag(1)
 
             aboutTab
                 .tabItem {
@@ -30,8 +42,9 @@ struct SettingsView: View {
                         Image(systemName: "info.circle")
                     }
                 }
+                .tag(2)
         }
-        .frame(width: 400, height: 300)
+        .frame(width: 420, height: 340)
     }
 
     // MARK: - General Tab
@@ -73,6 +86,49 @@ struct SettingsView: View {
                     viewModel.clearAll(keepPinned: false)
                 }
                 .foregroundColor(.red)
+            }
+        }
+        .padding()
+    }
+
+    // MARK: - Appearance Tab（外观 / 停留位置）
+
+    private var appearanceTab: some View {
+        @AppStorage("clipkit.panelPosition") var positionRaw = PanelPosition.bottom.rawValue
+        let current = PanelPosition(rawValue: positionRaw) ?? .bottom
+
+        return Form {
+            Section(String(localized: "settings.position.section", defaultValue: "停留位置")) {
+                LazyVGrid(
+                    columns: [GridItem(.flexible()), GridItem(.flexible())],
+                    spacing: 10
+                ) {
+                    ForEach(PanelPosition.allCases) { p in
+                        Button {
+                            positionRaw = p.rawValue
+                        } label: {
+                            VStack(spacing: 4) {
+                                Image(systemName: p.icon)
+                                    .font(.system(size: 18))
+                                Text(p.displayName)
+                                    .font(.system(size: 11))
+                            }
+                            .frame(maxWidth: .infinity)
+                            .padding(10)
+                            .background(
+                                current == p
+                                ? Color.accentColor.opacity(0.25)
+                                : Color.gray.opacity(0.12)
+                            )
+                            .cornerRadius(8)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+
+                Text(String(localized: "settings.position.hint", defaultValue: "面板停靠在屏幕的位置；上/下为全宽横条，左/右为全高竖条。"))
+                    .font(.system(size: 10))
+                    .foregroundColor(.secondary)
             }
         }
         .padding()

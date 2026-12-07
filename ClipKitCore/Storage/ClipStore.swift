@@ -34,12 +34,11 @@ final actor ClipStore {
 
     // MARK: - Public API
 
-    /// 添加一条剪贴板记录（自动去重）
+    /// 添加一条剪贴板记录（按内容哈希去重）
     /// - Returns: 新增的 Clip（如果成功），nil 表示重复被忽略
     func add(_ clip: Clip) -> Clip? {
-        // 去重：如果最近一条内容完全相同，跳过
-        if let last = clips.first(where: { !$0.isPinned }),
-           last.text == clip.text {
+        // 去重：哈希值相同的内容不重复添加到 ClipKit
+        if clips.contains(where: { $0.contentHash == clip.contentHash }) {
             return nil
         }
 

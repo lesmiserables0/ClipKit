@@ -92,7 +92,7 @@ struct BottomBarView: View {
                             selectedIndex = 0
                         }
                         .onSubmit {
-                            selectCurrent()
+                            copyCurrent()
                         }
 
                     if !viewModel.searchQuery.isEmpty {
@@ -364,11 +364,10 @@ struct BottomBarView: View {
                                 isVertical: true,
                                 onTap: {
                                     selectedIndex = index
-                                    selectCurrent()
                                 },
                                 onDoubleClick: {
                                     selectedIndex = index
-                                    selectCurrent()
+                                    copyCurrent()
                                 }
                             )
                             .id(clip.id)
@@ -385,11 +384,10 @@ struct BottomBarView: View {
                                 isVertical: false,
                                 onTap: {
                                     selectedIndex = index
-                                    selectCurrent()
                                 },
                                 onDoubleClick: {
                                     selectedIndex = index
-                                    selectCurrent()
+                                    copyCurrent()
                                 }
                             )
                             .id(clip.id)
@@ -429,10 +427,12 @@ struct BottomBarView: View {
 
     // MARK: - Actions
 
-    private func selectCurrent() {
+    /// 单击卡片 = 选中高亮（仅设置 selectedIndex，见卡片 onTap）
+    /// 双击卡片 / 回车 = 将内容复制到剪贴板（按 README 需求）
+    private func copyCurrent() {
         guard selectedIndex < viewModel.clips.count else { return }
         let clip = viewModel.clips[selectedIndex]
-        viewModel.copyAndPaste(clip)
+        viewModel.copyClip(clip)
         onClose()
     }
 }

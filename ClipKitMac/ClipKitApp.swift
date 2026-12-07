@@ -121,9 +121,83 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
                 systemSymbolName: "clipboard",
                 accessibilityDescription: "ClipKit"
             )
-            button.action = #selector(togglePanel)
+            // 左键切换面板，右键弹出菜单（设置/关于/退出）
+            button.action = #selector(statusItemClicked(_:))
             button.target = self
+            button.sendAction(on: [.leftMouseUp, .rightMouseUp])
         }
+    }
+
+    /// 状态栏图标点击：左键切换面板，右键（或 Control+左键）弹出菜单
+    @MainActor @objc private func statusItemClicked(_ sender: Any?) {
+        let event = NSApp.currentEvent
+        let isRight = event?.type == .rightMouseUp
+            || event?.modifierFlags.contains(.control) == true
+        if isRight {
+            showStatusMenu()
+        } else {
+            togglePanel()
+        }
+    }
+
+    /// 状态栏右键菜单：关于 ClipKit / 设置 / 停留位置 / 退出
+    @MainActor private func showStatusMenu() {
+        let menu = NSMenu()
+
+        let about = NSMenuItem(
+            title: String(localized: "menu.about", defaultValue: "关于 ClipKit"),
+            action: #selector(openAbout),
+            keyEquivalent: ""
+        )
+        let settings = NSMenuItem(
+            title: String(localized: "menu.settings", defaultValue: "设置…"),
+            action: #selector(openSettingsMenu),
+            keyEquivalent: ","
+        )
+        let position = NSMenuItem(
+            title: String(localized: "menu.position", defaultValue: "停留位置"),
+            action: #selector(openPosition),
+            keyEquivalent: ""
+        )
+        let quit = NSMenuItem(
+            title: String(localized: "menu.quit", defaultValue: "退出"),
+            action: #selector(quitApp),
+            keyEquivalent: "q"
+        )
+
+        for item in [about, settings, position, quit] {
+            item.target = self
+            menu.addItem(item)
+        }
+        menu.addItem(.separator())
+
+        if let button = statusItem.button {
+            let point = NSPoint(x: 0, y: button.bounds.height)
+            menu.popUp(positioning: nil, at: point, in: button)
+        }
+    }
+
+    /// 打开设置窗口并定位到指定页（0=通用 1=外观/停留位置 2=关于）
+    @MainActor private func openSettings(tab: Int) {
+        UserDefaults.standard.set(tab, forKey: Self.settingsTabKey)
+        NSApp.activate(ignoringOtherApps: true)
+        NSApp.sendAction(Selector(("showSettingsWindow:")), to: nil, from: nil)
+    }
+
+    @MainActor @objc private func openAbout() {
+        openSettings(tab: 2)
+    }
+
+    @MainActor @objc private func openSettingsMenu() {
+        openSettings(tab: 0)
+    }
+
+    @MainActor @objc private func openPosition() {
+        openSettings(tab: 1)
+    }
+
+    @MainActor @objc private func quitApp() {
+        NSApp.terminate(nil)
     }
 
     // MARK: - Global Hotkey (⇧⌘V)
@@ -331,5 +405,7 @@ extension Notification.Name {
 extension AppDelegate {
     /// 面板位置偏好的 UserDefaults 键
     static let panelPositionKey = "clipkit.panelPosition"
+    /// 设置窗口当前选中页（0=通用 1=外观/停留位置 2=关于）
+    static let settingsTabKey = "clipkit.settingsTab"
 }
 #endif
